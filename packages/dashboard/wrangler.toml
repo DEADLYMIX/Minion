@@ -1,0 +1,12 @@
+name = "minion-dashboard-worker"
+main = "worker/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ORCHESTRATOR_URL = "http://localhost:4747"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "minion-db"
+database_id = "placeholder-replace-with-real-id"
